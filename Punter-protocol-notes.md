@@ -1,3 +1,7 @@
+Testing **Punter protocol** to download files, from **Afterlife BBS**.
+
+Logging into BBS, then select the **D** option (**D** for **D**ownload), then selecting **1** (the first file available for download). After receiving the message "START DOWNLOAD", do the following:
+
 ```
 RECEIVER(c64) SENDER(bbs)
 ------------- -----------
