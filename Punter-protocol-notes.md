@@ -16,3 +16,14 @@ GOO
 S/B
               [filetype packet, maybe 4bytes]
 ```
+
+This also has an effect, but still don't know what extactly is:
+```
+RECEIVER(c64) SENDER(bbs)
+------------- -----------
+GOO
+              GOO
+S/B
+              ACK
+...???...
+```
