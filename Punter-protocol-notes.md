@@ -25,5 +25,6 @@ GOO
               GOO
 S/B
               ACK
-...???...
+S/B
+              ...???... [apparently random bytes]
 ```
